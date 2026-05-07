@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ahmed Nurudeen | Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    background:#020617;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#22c55e;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#22c55e;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.hero-content span{
+    color:#22c55e;
+}
+
+.hero-content p{
+    color:#94a3b8;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#22c55e;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#16a34a;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:40px;
+}
+
+.about{
+    text-align:center;
+}
+
+.skills-container,
+.projects-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:10px;
+    width:280px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#22c55e;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    background:#020617;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:38px;
+}
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Ahmed.dev</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Hello, I'm <span>Ahmed Nurudeen</span></h1>
+
+<p>
+Future Software Engineer, Entrepreneur, and Tech Builder focused on creating digital solutions, AI apps, and modern businesses.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<p>
+I am a student from Ghana learning software engineering and building real-world digital projects. My goal is to create innovative technology solutions and build global businesses in tech.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-container">
+
+<div class="card">
+<h3>HTML & CSS</h3>
+<p>Building responsive and modern websites.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Adding interactivity and functionality to websites.</p>
+</div>
+
+<div class="card">
+<h3>Entrepreneurship</h3>
+<p>Building brands, businesses, and online projects.</p>
+</div>
+
+<div class="card">
+<h3>AI Projects</h3>
+<p>Developing future AI-powered applications.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-container">
+
+<div class="card">
+<h3>Cancer Detection App</h3>
+<p>AI-powered mobile app idea focused on helping detect health conditions.</p>
+</div>
+
+<div class="card">
+<h3>Consultation Brand</h3>
+<p>Building an online consultation and advisory business.</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>My first personal portfolio website project.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<p>Instagram:@highest_anytime </p>
+<p>Whatsapp: 0537798611</p>
+
+<a href="#" class="btn">Hire Me</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ahmed Nurudeen | Portfolio Website</p>
+
+</footer>
+
+</body>
+</html>
